@@ -1,0 +1,5 @@
+# Tested with Python 3.12. Blender runs its own bundled Python.
+numpy==2.3.5
+pyproj==3.7.2
+shapely==2.1.1
+zstandard==0.25.0

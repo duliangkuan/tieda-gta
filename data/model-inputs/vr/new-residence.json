@@ -1,0 +1,54 @@
+{
+  "project": "石家庄铁道大学校本部学生新公寓、食堂项目",
+  "source_footprint": {
+    "osm_way": 1094655869,
+    "mapped_name": "新宿舍楼",
+    "levels_tag": 23,
+    "height_tag_m": null,
+    "url": "https://www.openstreetmap.org/way/1094655869",
+    "use": "保留原约139×51米的整组边界作为选取范围，不把23层外推至全地块。"
+  },
+  "construction_report": {
+    "publisher": "中国铁建股份有限公司认证官方微博，新浪新闻公开承载",
+    "date": "2022-09-23",
+    "url": "https://www.sina.cn/news/detail/4816886174587780.html",
+    "verified_statement": "正文称全项目含5栋公寓及两层地下配套；标题所称献礼为3栋，正文称当年开学季投入使用。",
+    "image_count_reviewed": 3,
+    "photo_observations": [
+      "正面照能见三道并列浅色公寓山墙，中间显著高于两端，各端墙中央只有窄竖向玻璃带及深色顶部色块。",
+      "三道浅色山墙之间有两块退后的玻璃立面，低于两端山墙，底部局部通透。",
+      "侧前方照片再次显示三条主要山墙的高低关系，画面边缘的其他楼体不能据此分配官方楼号。"
+    ]
+  },
+  "independent_context": {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "scope": "仅视觉核对总方位和邻接关系，不描摹商业影像轮廓，不随模型交付图片。",
+    "observations": [
+      "紧邻西侧田径场。三个重复的东西向主翼沿北—中—南方向排列。",
+      "两主翼之间的后部各有较低连接体量，与承建方从运动场方向发布的正面照片相符。"
+    ],
+    "image_capture_date": "未独立确认"
+  },
+  "original_model": {
+    "functional_regions": 5,
+    "source_id_count": 1,
+    "reconstruction": "在OSM实有外包边界内按照片中相对比例程序切出三翼、两段连接体，选取的五个独立可游览体块不等同经独立证实的五个正式楼号。",
+    "estimated_levels": {
+      "北翼": 17,
+      "北连接体": 13,
+      "中央高翼": 23,
+      "南连接体": 13,
+      "南翼": 17
+    },
+    "estimated_heights_m": {
+      "北翼": 53.35,
+      "北连接体": 40.95,
+      "中央高翼": 71.95,
+      "南连接体": 40.95,
+      "南翼": 53.35
+    },
+    "basis": "23层属OSM整个对象的标签，赋给照片最高中翼；两端与连接体按正立面相对高度约0.74与0.57估层，各层3.10米并加0.65米檐口估高。单栋没有竣工实测高度和楼脚边线。",
+    "underground": "发布资料确认全项目地下配套两层，未独立获得其轮廓、出入口及分区。",
+    "image_rights": "交付内容为原创几何及文字说明，施工照片及参考卫星影像均不随模型分发。"
+  }
+}

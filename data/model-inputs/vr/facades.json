@@ -1,0 +1,431 @@
+{
+  "campus": "石家庄铁道大学校本部",
+  "tour_source": "https://www.redian720.com/pano/demo/sjztddx/",
+  "scene_index_source": "https://www.redian720.com/pano/demo/sjztddx/tour.xml",
+  "survey_scope": "69个定点全景的前后左右顶底均经人工观察；重点建筑再比对完整正面和航拍。全景为历史影像，地图边界来自当前OSM。",
+  "map_caveat": "仅前八个航拍机位有坐标。观看方向与建筑坐标要分开，xml中的相机位置不作为门或建筑中点。",
+  "license": "下列文字为观看后独立撰写，模型特征由代码生成。参考照片无公开再分发授权，不纳入发布资产。",
+  "profiles": [
+    {
+      "name": "第一教学楼",
+      "osm_way": 545660900,
+      "scene_ids": [
+        9,
+        10,
+        2
+      ],
+      "style": "first",
+      "storeys_evidence": "10近景下限为首层与其上三排；画面上缘裁切，不能当总层数。",
+      "wall": "暖白、米灰立框",
+      "windows": "宽组窗，窗下浅色折面凸板，细而高的柱条",
+      "entrance": "低平挑檐，前有花坛；建模不保留临时70周年数字。",
+      "crown_or_passage": "檐部及屋顶细部未确认。",
+      "orientation": "10背面能见南门外住宅，与南门至一教的轴线、OSM位置一致，朝南为推断。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "第二教学楼",
+      "osm_way": 545622776,
+      "scene_ids": [
+        12
+      ],
+      "style": "second",
+      "storeys_evidence": "12可辨入口层加至少四排上层窗，屋顶截断。",
+      "wall": "浅粉细砖，白色左右带",
+      "windows": "间距规则的方形窗，深蓝反光",
+      "entrance": "四根浅色圆柱、扁平长檐、低台阶",
+      "crown_or_passage": "屋顶及后侧未确定。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "第四教学楼",
+      "osm_way": 545660899,
+      "scene_ids": [
+        32
+      ],
+      "style": "fourth",
+      "storeys_evidence": "门口正视裁到门顶上一段，不能据单图统计全楼。",
+      "wall": "浅色小面砖，灰色块石墙脚",
+      "windows": "金属色窄框，门侧高窗",
+      "entrance": "门上突出小平台、黄赭栏板及托架，玻璃门与台阶",
+      "crown_or_passage": "小平台不等于全楼连续阳台。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "图书馆",
+      "osm_way": 545660905,
+      "scene_ids": [
+        15,
+        16
+      ],
+      "style": "library",
+      "storeys_evidence": "15近景清楚见首层廊下加两条完整以上上层窗带；全高有裁切。",
+      "wall": "暖灰墙、粉米色立柱；门区中心红色石板",
+      "windows": "浅横遮阳板，竖柱把长窗分组",
+      "entrance": "长横向廊顶、柱列、中央额板，两侧入口各有台阶",
+      "crown_or_passage": "屋顶未见清晰结构，额板不绘字。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "基础教学楼",
+      "osm_way": 545622746,
+      "scene_ids": [
+        6,
+        36,
+        38,
+        39
+      ],
+      "style": "tower",
+      "storeys_evidence": "校方建筑研究给出主体81米、19个地上层；06前低翼可见约6层。",
+      "wall": "浅米色板材、浅色格栅",
+      "windows": "两组并排高窗格夹蓝玻璃纵带，低翼也有竖向密肋",
+      "entrance": "06/36为四柱、阶梯式顶框、玻璃中庭；38为另一组巨型矩形门框。",
+      "crown_or_passage": "两条高翼形成双冠；下方另有和主体垂直高度不同的低翼、中庭弧盖。",
+      "orientation": "06飞行机位在建筑南侧，航拍面为南面；38的绝对朝向未独立测定。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "春晖楼",
+      "osm_way": 543814740,
+      "scene_ids": [
+        7,
+        8,
+        50,
+        54
+      ],
+      "style": "spring",
+      "storeys_evidence": "08南立面中央两侧可辨约13排方窗（含基座）；属于照片读数。",
+      "wall": "淡米粉色石材感框架，灰色墙脚",
+      "windows": "两翼绿玻璃带成浅弧，中央列为方窗及绿玻璃块，外挂空调",
+      "entrance": "真正通高的架空门廊，54地面正视能看到对侧，带粗圆柱。",
+      "crown_or_passage": "上部窗墙阶梯状逐级内收，屋顶两方形突出；见08。",
+      "orientation": "08航拍机位在本栋南侧，南可见面可靠；54只证明通洞与柱列，不当作精确门点。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "开元楼",
+      "osm_way": 543814741,
+      "scene_ids": [
+        55
+      ],
+      "style": "kaiyuan",
+      "storeys_evidence": "仅能从55确认低入口门面，不使用航拍背景高楼层数。",
+      "wall": "灰色门框及基座，较浅山墙",
+      "windows": "入口两侧局部成排小窗",
+      "entrance": "层层退入的矩形框，与门前横向台阶相连",
+      "crown_or_passage": "正面三角山墙有红星；模型采用山墙轮廓，不绘红星标识。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "大礼堂",
+      "osm_way": 543815624,
+      "scene_ids": [
+        1,
+        6
+      ],
+      "style": "unprofiled",
+      "storeys_evidence": "独立场景无名为大礼堂者；不估总层数。",
+      "wall": "未能将近景墙面与该OSM对象唯一对应。",
+      "windows": "未知",
+      "entrance": "未知",
+      "crown_or_passage": "06机位在其轮廓附近，俯视可见屋面，不能据此独定主入口和完整屋顶。",
+      "orientation": "只有OSM轮廓；不额外生成仿真立面。",
+      "confidence": "unresolved"
+    },
+    {
+      "name": "第一食堂",
+      "osm_way": 545660886,
+      "scene_ids": [
+        45
+      ],
+      "style": "dining1",
+      "storeys_evidence": "首层加多排上层方窗，因视角裁切不指定全层数。",
+      "wall": "浅粉、暖白；门厅两金黄方柱",
+      "windows": "分组方窗，广场侧近边有绿玻璃转角",
+      "entrance": "横向厚挑檐、宽台阶与金黄柱",
+      "crown_or_passage": "全屋顶不能由此确认。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "第二食堂",
+      "osm_way": 545660885,
+      "scene_ids": [
+        46
+      ],
+      "style": "dining2",
+      "storeys_evidence": "只确认有高位成组窗，完整层数未知。",
+      "wall": "浅白横向面砖",
+      "windows": "门上方矩形高窗带",
+      "entrance": "低平宽门廊及浅圆柱",
+      "crown_or_passage": "树冠和脸谱范围使顶部不可断定。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "综合餐厅",
+      "osm_way": 545660884,
+      "scene_ids": [
+        53,
+        52
+      ],
+      "style": "refectory",
+      "storeys_evidence": "53完整中心门面显示首层及多排上层窗，不从遮挡的屏幕区计楼层。",
+      "wall": "暖米色墙体，白色竖框",
+      "windows": "两翼成排方窗，局部遮阳条",
+      "entrance": "门上方有中央黑色矩形大屏，白色长挑檐，前方彩色球场。",
+      "crown_or_passage": "大屏之上有白色菱形标识；模型只模拟几何轮廓。",
+      "orientation": "OSM最近篮球场在本栋西偏北约75米，53面对建筑的地面是彩色球场；建模将展示面放在西面，为相对方位推断。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "体育教学馆",
+      "osm_way": null,
+      "scene_ids": [
+        14,
+        18
+      ],
+      "style": "gym",
+      "storeys_evidence": "运动馆内净高不能从外窗带数量换算。",
+      "wall": "浅墙和显著红色大檐",
+      "windows": "两条窄水平深窗带",
+      "entrance": "两独立圆柱支撑前伸门廊和玻璃门。",
+      "crown_or_passage": "可见红色连续檐带；屋脊形状未完全确认。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "游泳教学馆",
+      "osm_way": null,
+      "scene_ids": [
+        18,
+        14
+      ],
+      "style": "pool",
+      "storeys_evidence": "可辨低入口部分，池厅净高未知。",
+      "wall": "浅色墙和深一些的基部",
+      "windows": "小而高的窗成行",
+      "entrance": "中央玻璃门与层叠台阶。",
+      "crown_or_passage": "轻微挑出檐边。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "第四实验楼",
+      "osm_way": null,
+      "scene_ids": [
+        20
+      ],
+      "style": "lab4",
+      "storeys_evidence": "近景可见地面入口及上层窗，但无法计全高。",
+      "wall": "米白小方砖、浅灰平檐",
+      "windows": "双扇方窗",
+      "entrance": "平厚门檐与方柱",
+      "crown_or_passage": "未确认",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "机械工程学院",
+      "osm_way": null,
+      "scene_ids": [
+        21
+      ],
+      "style": "mechanical",
+      "storeys_evidence": "近景可见底层、三排完整上窗与局部裁切窗。",
+      "wall": "淡粉色面砖，黄褐色檐板",
+      "windows": "中轴竖向宽窗，左右方窗及外挂机",
+      "entrance": "平挑檐、两红褐色柱及台阶。",
+      "crown_or_passage": "周围院落有更矮的旧楼。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "材料试验中心",
+      "osm_way": null,
+      "scene_ids": [
+        33
+      ],
+      "style": "materials",
+      "storeys_evidence": "仅可确认数层，未计总层数。",
+      "wall": "中央红砖色小方砖、左右白色",
+      "windows": "两侧长条蓝窗，中央有独立方窗",
+      "entrance": "白色折面雨篷，金色斜撑、门前绿植和台阶。",
+      "crown_or_passage": "上部未完整取景",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "第一实验楼",
+      "osm_way": 545660911,
+      "scene_ids": [
+        34
+      ],
+      "style": "unprofiled",
+      "storeys_evidence": "不能以树冠遮挡面数推算。",
+      "wall": "白墙",
+      "windows": "山墙可见少量独立小窗",
+      "entrance": "未确认门户",
+      "crown_or_passage": "局部体量有高度错落。",
+      "orientation": "34只确认近处立面，未指定门。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "国家重点实验室",
+      "osm_way": null,
+      "scene_ids": [
+        4,
+        28
+      ],
+      "style": "laboratory",
+      "storeys_evidence": "低入口与后方高楼需分开辨认，楼层未确定。",
+      "wall": "白灰面板和深蓝玻璃",
+      "windows": "深蓝连续玻璃窗带",
+      "entrance": "金属支架、斜拉玻璃雨篷和浅台阶",
+      "crown_or_passage": "航拍可见深色屋顶阵列，未辨别设备用途。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "信息科学与技术学院",
+      "osm_way": null,
+      "scene_ids": [
+        29
+      ],
+      "style": "information",
+      "storeys_evidence": "仅见入口层和数排上层，未确认总楼层。",
+      "wall": "白灰砖面，中央凸出窄柱列",
+      "windows": "窗带与独立窄窗并排",
+      "entrance": "较低的长砖檐、台阶和绿化。",
+      "crown_or_passage": "未确认",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "留学生宿舍",
+      "osm_way": 545660893,
+      "scene_ids": [
+        31,
+        56
+      ],
+      "style": "intl",
+      "storeys_evidence": "不能确定OSM中的单个留学生宿舍具体对应男楼或女楼。",
+      "wall": "两处均为浅色；男公寓入口略带红棕细部",
+      "windows": "独立窗混合水平带",
+      "entrance": "31弧形白挑檐及台阶；56平挑檐、双柱及玻璃门。",
+      "crown_or_passage": "保留二者区别。",
+      "orientation": "单个OSM对象只采用浅色小雨篷，不据一个标签合并两栋。",
+      "confidence": "ambiguous-assignment"
+    },
+    {
+      "name": "2栋",
+      "osm_way": 545660894,
+      "scene_ids": [
+        63
+      ],
+      "style": "dorm",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "4栋",
+      "osm_way": 545622753,
+      "scene_ids": [
+        62
+      ],
+      "style": "dorm_end",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "6栋",
+      "osm_way": null,
+      "scene_ids": [
+        49
+      ],
+      "style": "dorm",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "direct-image-unbound"
+    },
+    {
+      "name": "7栋",
+      "osm_way": 545622750,
+      "scene_ids": [
+        60
+      ],
+      "style": "dorm_end",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "9栋",
+      "osm_way": 545660888,
+      "scene_ids": [
+        61
+      ],
+      "style": "dorm",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "10栋",
+      "osm_way": 545660889,
+      "scene_ids": [
+        44
+      ],
+      "style": "dorm",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    },
+    {
+      "name": "11栋",
+      "osm_way": 545660890,
+      "scene_ids": [
+        42,
+        43
+      ],
+      "style": "dorm",
+      "storeys_evidence": "正面多层窗列，照片遮挡/裁切，未据此强制全楼层数。",
+      "wall": "局部浅粉与奶白墙带，灰基部。",
+      "windows": "常规方窗和部分外挂机；4/7栋山墙仅少数小窗。",
+      "entrance": "门上有浅平雨篷；使用蓝绿门色或平檐线作识别。",
+      "crown_or_passage": "水平屋檐或部分屋顶未完整入镜。",
+      "orientation": "VR街景缺乏经核准的北向。模型沿所选步行入口外立面作近似，不把相机所在点用作门坐标。",
+      "confidence": "photo-direct"
+    }
+  ]
+}

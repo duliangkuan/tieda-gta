@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1,viewport-fit=cover"
+    /><meta name="theme-color" content="#1e3440" /><title>铁大版GTA · 星港沙盒</title
+    ><style>
+      /* CSS */
+    </style></head
+  >
+  <body
+    ><main id="starport">
+      <canvas id="islandView" tabindex="0" aria-label="星港群岛三维游戏"></canvas><div class="vign"></div>
+      <section id="titleScreen"
+        ><header
+          ><span class="brand-symbol">◈</span><b>STARPORT ARCADE</b
+          ><button data-action="help">操作指南　?</button></header
+        >
+        <div class="title-copy"
+          ><div class="edition"><i></i> 星港沙盒 · 海港开放世界</div><h1>铁大版<span>GTA</span></h1
+          ><p>驾驶、飞行、挑战训练机，或亲眼看着整座岛屿化为烟云。</p
+          ><div class="cover-buttons"
+            ><button id="islandStart" data-action="start" class="coral">进入星港　→</button
+            ><button id="showFromHome" data-action="specials" class="frost">全图大招</button></div
+          ><button class="campus-link" data-action="campus">追光手记 · 铁大本部摄影与观光　↗</button></div
+        ></section
+      >
+      <div id="overlayHUD" hidden
+        ><div class="head"
+          ><div class="wordmark"
+            ><i>◈</i><div><b>星港沙盒</b><small>STARPORT</small></div></div
+          >
+          <div class="nav"
+            ><button id="garage" data-action="garage">车库 <kbd>V</kbd></button
+            ><button id="challenge" data-action="challenge">训练场 <kbd>T</kbd></button
+            ><button id="ultimate" data-action="specials">全图大招 <kbd>N</kbd></button
+            ><button data-action="menu" aria-label="暂停菜单">Ⅱ</button></div
+          ></div
+        >
+        <div class="mission-card"
+          ><div class="rubric"><span id="taskKind">自由沙盒</span><i></i><span id="taskNo"></span></div
+          ><h2 id="taskTitle">环岛大道</h2><p id="taskText"></p><div class="bar" id="taskBar"><i></i></div
+        ></div>
+        <div class="score-card"
+          ><small>积分</small><strong id="score">0000</strong><span id="combo"></span
+        ></div>
+        <div id="aim"><i></i></div><div id="lock" hidden></div
+        ><div id="notice" role="status"><b></b><span></span></div>
+        <div class="left-bottom"
+          ><canvas id="radar" width="195" height="126" aria-label="星港简图"></canvas
+          ><div id="district">星港群岛</div></div
+        >
+        <div class="loadout"
+          ><div id="toolInfo"><b></b><span></span></div><div id="slots"></div
+          ><div class="energy"
+            ><small>能量</small><i><b></b></i><span></span></div
+        ></div>
+        <div class="vehicle-card"
+          ><span id="vehicleType">跑车</span><div><b id="velocity">000</b><small>km/h</small></div
+          ><em id="altitude"></em
+        ></div>
+        <div class="touch-pad"
+          ><div id="stick"><b></b></div
+          ><div class="touch-ops"
+            ><button data-hold="up" id="upBtn">上升</button><button data-hold="down" id="downBtn">下降</button
+            ><button data-hold="guard">格挡</button><button data-hold="fire" class="fire">使用</button></div
+          ></div
+        ></div
+      >
+      <section class="cinema" id="cinema" hidden
+        ><div class="letter top"></div><div class="letter bottom"></div
+        ><div class="cinema-head"
+          ><div><small>星港全图演出</small><b id="showName"></b></div
+          ><button data-action="skip">跳至余波　→</button></div
+        ><div class="cinema-foot"
+          ><span id="showStage"></span><div><i id="showProgress"></i></div><b id="showRatio"></b></div
+      ></section>
+      <div id="flash"></div>
+      <div id="panels" hidden
+        ><section class="panel" role="dialog" aria-modal="true" aria-labelledby="panelHead"
+          ><div class="panel-head"
+            ><div><small id="panelSub"></small><h2 id="panelHead"></h2></div
+            ><button data-action="close" id="closePanel" aria-label="关闭">×</button></div
+          ><div id="panelBody"></div></section
+      ></div>
+      <div id="campusHost" hidden><button id="leaveCampus" data-action="leaveCampus">← 星港沙盒</button></div>
+      <div id="loader"><i>◈</i><h2>星港沙盒</h2><p id="loadNote">正在建造群岛…</p></div> </main
+    ><!-- PAYLOAD --></body
+  ></html
+>

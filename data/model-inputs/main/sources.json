@@ -1,0 +1,71 @@
+{
+  "campus": "石家庄铁道大学校本部（北二环东路17号）",
+  "english_name": "Shijiazhuang Tiedao University",
+  "accessed_local_date": "2026-12-01",
+  "crs": "RFC 7946 GeoJSON, WGS84, longitude/latitude; areas calculated using EPSG:32650.",
+  "bounds_wgs84": [
+    114.4965546,
+    38.0799903,
+    114.5086641,
+    38.0856011
+  ],
+  "boundary_area_m2": 421285,
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/relation/7125713",
+      "terms": "https://www.openstreetmap.org/copyright",
+      "public_extract": "https://www.openstreetmap.org/api/0.6/map?bbox=114.4960,38.0795,114.5090,38.0860",
+      "use": "Six unclosed outer ways in relation 7125713 are polygonized into one connected campus. Outdoor features are clipped to that polygon. Element URLs and IDs are carried in the output."
+    },
+    {
+      "name": "Overture Maps — buildings",
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "use": "Independent coverage check and supplement handled separately by the atlas extractor. Its main.geojson includes a buffer outside campus; select inside/crossing outlines and deduplicate against the 38 OSM buildings."
+    },
+    {
+      "name": "石家庄铁道大学官网 · 铁大VR全景",
+      "url": "https://www.stdu.edu.cn/",
+      "viewer": "https://www.redian720.com/pano/demo/sjztddx/",
+      "scene_index": "https://www.redian720.com/pano/demo/sjztddx/tour.xml",
+      "map_config": "https://www.redian720.com/pano/demo/sjztddx/skin/cms_config.xml",
+      "use": "核对建筑物、园区和广场名称及外观；记录方位只作比对。未把实景照片、全景图、贴图用于模型或公开交付。",
+      "license": "未发现可随模型再分发图像的许可。"
+    },
+    {
+      "name": "高力强等：基于空间句法的校园空间提升改造设计研究——以石家庄铁道大学为例",
+      "url": "https://dzxyxb.dzu.edu.cn/__local/D/0A/94/609BF62D5E18AA94AE5DAD09083_50D5D5E1_AF1607.pdf",
+      "use": "2020年学报印刷页48–51确认老校区沁园地理关系、双水池、世纪钟、广场等；改造建议未当作现状。"
+    },
+    {
+      "name": "冯桂珍等：VRML虚拟校园漫游与交互技术",
+      "url": "http://www.txxb.com.cn/CN/abstract/abstract891.shtml",
+      "pdf": "http://www.txxb.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=891",
+      "use": "第五页图5显示2011年沁园世纪钟四面钟表及基座。2026年查看的校方VR场景16再次确认塔和两池间步桥关系，约定位至西端广场，未实测塔基。"
+    },
+    {
+      "name": "高力强等：基于运行数据的高校绿色建筑节能潜力分析",
+      "url": "https://www.labxing.com/files/lab_publications/996-1585042957-tUqFZQ2w.pdf",
+      "use": "第2页给出基础教学楼主体81米，地上19层、地下2层，并载其教学、办公用途。已单独关联到 OSM way 545622746。"
+    }
+  ],
+  "counts": {
+    "boundary": 1,
+    "building": 38,
+    "road": 89,
+    "water": 3,
+    "pitch": 6,
+    "green": 25,
+    "plaza": 3,
+    "landmark": 13
+  },
+  "notes": [
+    "OSM建筑38栋为公开源可辨的带building标签轮廓，不能作为本部楼栋总数。绿地类别包括18处landuse=recreation_ground，地面材质并不一定是草坪。水面包含两处喷泉和一个游泳池。部分穿界道路仅在边界处相切或长度不足1米，已排除。",
+    "一教、图书馆和大礼堂等标签点来自对应建筑多边形；八零广场为真实OSM广场面；校门标签位于边界与内外道路的交点，已经与校方全景名称及接近位置比对。",
+    "沁园园区标点在两处水池附近。世纪钟约位使用本部VR场景16前后两面图、2011论文图5和公开OSM双池间步道、西侧广场环线交叉比对；近似到西侧广场而非塔基，保留12米定位不确定度。",
+    "官网VR的七个命名航拍与导航图的七个热点拟合二维仿射后，平面残差RMS约29米，最大约49米。热点含飞行机位与手工偏移，不能作为新增建筑边线或门线，未将这些拟合点并入几何。",
+    "OSM原始标签提供两处楼层数（way 546507756 五层、1094655869 二十三层），基础楼另有论文实据。没有出处的楼层和高度在调查数据中为null，供下游模型另行标注估算。",
+    "基础楼H形轮廓按纸面高度、航拍06南向前景矮翼与后景高塔分四段。四个WGS84面无重叠且面积合计覆盖原足迹99.9997%。北主体81米/19层有文献值，南两翼各约7层/29米、门厅高度均为影像估计。"
+  ]
+}

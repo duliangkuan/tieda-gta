@@ -1,0 +1,10 @@
+{
+  "checked": "2026-12-01",
+  "basis": "公开参考用于区别有凭据的用途、建筑高度与程序生成的室内示意。未取得可直接复用的全校园逐层竣工模型。",
+  "buildings": [
+    {"name":"第一教学楼","osm_way":545660900,"verified":["研究者从形态出发分析场地、平面和立面，归纳轴线、九宫格及A-B-A三段式等建筑特征。","2015年现场报道记录一教、二教走廊内的铁路文化图片展示。"],"sources":["https://qdjg.cbpt.cnki.net/portal/journal/portal/client/paper/d1d38ea5e79774622541a717195983ef","https://www.chinanews.com/cul/2015/04-10/7199507.shtml"],"unverified":"当前各层隔墙、室内尺寸、楼层导览位置和展板现状。"},
+    {"name":"基础教学楼","osm_way":545622746,"verified":["主体81米，地上19层、地下2层。","教学兼科研办公，文献举例包括教室、办公室与公共走廊。"],"sources":["https://www.labxing.com/files/lab_publications/996-1585042957-tUqFZQ2w.pdf","https://cjournal.hep.com.cn/2095-0373/CN/10.13319/j.cnki.sjztddxxbzrb.2018.02.13"],"unverified":"逐层隔间、各层用途分配及裙房细分高度。"},
+    {"name":"图书馆","osm_way":545660905,"verified":["官网公开全景列有图书馆场景；校方读者服务报道介绍纸质图书外借和数字文献服务。"],"sources":["https://www.redian720.com/pano/demo/sjztddx/","https://www.eol.cn/hebei/hebeinews/202004/t20200426_1723596.shtml","https://lib.stdu.edu.cn/"],"unverified":"本次由大学官网跳转图书馆官网进入了统一身份认证，未取得公开可验证的当期逐层导览。借阅、阅览使用场景可作功能示意。"},
+    {"name":"其他建筑","verified":[],"unverified":"本部完整OSM快照在校园内没有入口节点可与逐栋实测入口匹配。程序入口、隔断、家具和楼层交通空间须标注为生成的参观示意。"}
+  ]
+}

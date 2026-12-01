@@ -1,0 +1,26 @@
+{
+  "name": "tieda-gta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "铁大版GTA，包含星港沙盒和铁大本部摄影探索两个离线 Three.js 游戏模式。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duliangkuan/tieda-gta.git"
+  },
+  "homepage": "https://github.com/duliangkuan/tieda-gta",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.blend binary
+*.glb binary
+*.gz binary
+*.zip binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+docs/index.html -text -diff linguist-generated=true
+LICENSES/*.txt -whitespace

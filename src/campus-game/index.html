@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    /><meta name="theme-color" content="#162924" /><title>铁大版GTA · 追光手记</title
+    ><style>
+      /* STYLES */
+    </style></head
+  ><body>
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="ic-camera" viewBox="0 0 24 24">
+          <path d="M3 8h4l2-3h6l2 3h4v12H3z" />
+          <circle cx="12" cy="13.5" r="3.5" />
+          <path d="M17.5 10.5H19" />
+        </symbol>
+        <symbol id="ic-map" viewBox="0 0 24 24">
+          <path d="m2 6 6.5-3 7 3 6.5-3v15l-6.5 3-7-3L2 21zM8.5 3v15m7-12v15" />
+        </symbol>
+        <symbol id="ic-album" viewBox="0 0 24 24">
+          <rect x="5" y="4" width="16" height="14" rx="1" />
+          <path d="m7 15 4-4 3 3 2-2 3 3M2 8v13h15" />
+          <circle cx="16" cy="8" r="1" />
+        </symbol>
+        <symbol id="ic-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3" /></symbol>
+        <symbol id="ic-sound" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-4v14l-5-4H3zM16 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14" />
+        </symbol>
+        <symbol id="ic-pin" viewBox="0 0 24 24">
+          <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+          <circle cx="12" cy="10" r="2.3" />
+        </symbol>
+        <symbol id="ic-bike" viewBox="0 0 24 24">
+          <circle cx="5.2" cy="16.8" r="3.6" />
+          <circle cx="18.8" cy="16.8" r="3.6" />
+          <path d="m5 16.6 4.2-7.1 4.2 7.1H6m4.2-7.1h6.2l2.5 7.1m-3.7-11H18M7 7.1h3" />
+        </symbol>
+        <symbol id="ic-walk" viewBox="0 0 24 24">
+          <circle cx="14" cy="4" r="1.8" />
+          <path d="m11 8 3-1 2 5 3 2m-7-5-2 6 4 3 1 4m-5-7-2 5-3 2m6-12-3 3-3 1" />
+        </symbol>
+        <symbol id="ic-mark" viewBox="0 0 30 30">
+          <path d="M5 10V6h5m10 0h5v4m0 10v4h-5m-10 0H5v-4" />
+          <circle cx="15" cy="15" r="6" />
+          <path d="m12 10 5 2 3 4-3 4-5-2-3-4z" />
+        </symbol>
+      </defs>
+    </svg>
+    <main id="game">
+      <canvas id="screen" tabindex="0" aria-label="铁大校园三维游戏"></canvas><div class="shade"></div>
+      <section id="homeScreen" class="home"
+        ><div class="home-top"
+          ><span class="brand"
+            ><svg><use href="#ic-mark" /></svg> 石家庄铁道大学</span
+          ><button class="glass" data-do="help">操作指南　?</button></div
+        >
+        <div class="cover"
+          ><div class="film-tag"><i></i> 追光手记 · 本部校园摄影探索</div><h1>铁大版GTA</h1
+          ><p>带上相机与单车，拍一册属于你的铁大。</p
+          ><div class="cover-actions"
+            ><button id="start" class="gold" data-do="start">开始采风 <span>→</span></button
+            ><button id="freestart" class="secondary" data-do="free">自由探索</button></div
+          ></div
+        >
+        <div class="cover-location"
+          ><svg><use href="#ic-pin" /></svg><div><b>校南门</b><small>石家庄 · 本部校区</small></div></div
+        ></section
+      >
+      <div id="hud" hidden>
+        <div class="top"
+          ><div class="identity"
+            ><svg><use href="#ic-mark" /></svg
+            ><div><b>追光手记</b><small id="weather">本部校园</small></div></div
+          ><div class="top-actions"
+            ><button class="glass" data-do="garage">观光车库</button
+            ><button class="glass" id="albumBtn" data-do="album"
+              ><svg><use href="#ic-album" /></svg><span id="albumCount">0 / 4</span></button
+            ><button class="glass" data-do="map" aria-label="校园地图"
+              ><svg><use href="#ic-map" /></svg></button
+            ><button class="glass" data-do="pause" aria-label="暂停游戏"
+              ><svg><use href="#ic-pause" /></svg></button></div
+        ></div>
+        <section class="mission"
+          ><div class="tag"
+            ><span id="questLabel">摄影委托</span><i></i><span id="questStep">01 / 04</span></div
+          ><h2 id="questTitle"></h2><p id="questDetail"></p><div class="nav-cue" id="navCue" hidden></div
+          ><div class="progress" id="progress"></div
+        ></section>
+        <div id="tracker" hidden><span class="marker-symbol"></span><span id="targetDist"></span></div>
+        <div id="toast" role="status"><b></b><span></span></div>
+        <div class="hud-bottom"
+          ><div class="survey"
+            ><button id="miniBtn" aria-label="打开校园地图" data-do="map"
+              ><canvas id="mini"></canvas><span>N</span><small>M</small></button
+            ><div
+              ><span class="loc-title" id="location">校南门</span
+              ><span class="loc-sub" id="area">本部校区</span></div
+            ></div
+          >
+          <div class="hints"
+            ><button id="contextBtn" data-do="interact" class="context" hidden></button
+            ><div class="keyrow"
+              ><span><kbd>WASD</kbd> 移动</span><button data-do="bike"><kbd>B</kbd> 单车</button
+              ><button data-do="photo"><kbd>P</kbd> 相机</button
+              ><button data-do="camera"><kbd>C</kbd> 视角</button
+              ><button data-do="map"><kbd>M</kbd> 地图</button></div
+            ></div
+          >
+          <div class="mobility"
+            ><svg id="travelIcon"><use href="#ic-walk" /></svg><span id="moveLabel">步行</span
+            ><b id="speed">0</b><small>km/h</small></div
+          ></div
+        ></div
+      >
+      <div id="photoHud" hidden
+        ><div class="lens-frame"
+          ><i></i><i></i><i></i><i></i><div id="grid"></div><div class="reticle" id="reticle"></div></div
+        ><div class="view-top"
+          ><span><i></i> 取景器</span><b id="filmCount">01 / 04</b></div
+        ><div class="view-target" id="frameStatus">对准拍摄目标</div
+        ><div class="view-bottom"
+          ><button data-do="photo" class="glass">退出取景 <kbd>P</kbd></button
+          ><div class="lens-controls"
+            ><button data-do="lens" id="lensBtn">28 mm</button
+            ><button data-do="exposure" id="evBtn">EV 0</button
+            ><button data-do="stock" id="stockBtn">日光</button><button data-do="grid">网格</button></div
+          ><button id="capture" data-do="shutter"
+            ><i></i><span>拍摄 <kbd>空格</kbd></span></button
+          ></div
+        ></div
+      >
+      <div class="touch-ui" id="touchUI" hidden
+        ><div id="joystick" aria-label="移动摇杆"><i></i></div
+        ><div class="touch-actions"
+          ><button data-do="interact" id="touchUse">互动</button
+          ><button data-do="bike" id="touchBike">单车</button
+          ><button data-do="photo" class="touch-photo" aria-label="相机"
+            ><svg><use href="#ic-camera" /></svg></button></div
+      ></div>
+      <div id="scenicClimb" class="floorbar" hidden
+        ><button data-lift="Space">上升</button><button data-lift="ControlLeft">下降</button></div
+      ><div class="floorbar" id="floorbar" hidden
+        ><button data-do="floorDown" aria-label="下一层">−</button><span id="floorLabel">1F</span
+        ><button data-do="floorUp" aria-label="上一层">+</button></div
+      >
+      <div id="flash"></div
+      ><div id="print" hidden
+        ><img alt="刚拍下的校园照片" /><div><b></b><span></span></div
+      ></div>
+      <div class="veil" id="overlay" hidden
+        ><section class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle"
+          ><header
+            ><div><span class="kicker" id="panelTop"></span><h2 id="panelTitle"></h2></div
+            ><button class="close" data-do="close" aria-label="返回">×</button></header
+          ><div class="content" id="content"></div></section
+      ></div>
+      <div id="loading"
+        ><svg><use href="#ic-mark" /></svg><b>追光手记</b><span id="loadText">正在展开校园…</span></div
+      ></main
+    >
+    <!-- GAME --></body
+  ></html
+>
