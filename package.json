@@ -1,6 +1,6 @@
 {
   "name": "tieda-gta",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "铁大版GTA，包含星港沙盒和铁大本部摄影探索两个离线 Three.js 游戏模式。",
